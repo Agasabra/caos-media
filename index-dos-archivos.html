@@ -1,0 +1,582 @@
+<title>Caos Media</title>
+<meta name="claude:viewport-fit-sides" content="cover">
+<link rel="stylesheet" href="estilos.css">
+
+<div class="grain" id="grain" aria-hidden="true"></div>
+<canvas class="dust" id="dust" aria-hidden="true"></canvas>
+
+<header class="site-header">
+  <div class="wrap">
+    <a class="brand" href="#inicio" aria-label="Caos Media, ir al inicio"><i></i>Caos Media</a>
+    <nav class="quick" aria-label="Accesos rápidos"><a href="#portfolio">Portfolio</a><a href="#paquetes">Paquetes</a><a href="#contacto">Contacto</a><a class="q-form" href="https://docs.google.com/forms/d/e/1FAIpQLSf0N-QRCae5XlYT5N7l_I6ZDhpMIEP4I5SInj2jCAUiG7ltmg/viewform?usp=dialog" target="_blank" rel="noopener">Formulario</a></nav>
+    <div class="soc"><a href="https://www.instagram.com/caosmedia" target="_blank" rel="noopener" aria-label="Instagram de Caos Media"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="3" y="3" width="18" height="18" rx="5"/><circle cx="12" cy="12" r="4.2"/><circle cx="17.2" cy="6.8" r=".6" fill="currentColor"/></svg></a><a href="https://www.linkedin.com/company/caos-media/" target="_blank" rel="noopener" aria-label="LinkedIn de Caos Media"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="3" y="3" width="18" height="18" rx="3"/><path d="M8 11v6M8 7.8v.1M12 17v-6M12 13.3c0-1.5 1.1-2.3 2.4-2.3 1.6 0 2.6 1 2.6 2.8V17"/></svg></a></div>
+    <button class="menu-btn" id="menuBtn" aria-expanded="false" aria-controls="nav" aria-label="Abrir menú"><span></span></button>
+    <nav class="nav" id="nav" aria-label="Principal">
+      <button class="nav-close" id="navClose" type="button" aria-label="Cerrar menú"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="3" stroke-linecap="round" aria-hidden="true"><path d="M5 5l14 14M19 5 5 19"/></svg></button>
+      <a href="#que-hacemos">Qué hacemos</a>
+      <a href="#servicios">Servicios</a>
+      <a href="#portfolio">Portfolio</a>
+      <a href="#como-trabajamos">Cómo trabajamos</a>
+      <a href="#paquetes">Paquetes</a>
+      <a href="#quienes-somos">Quiénes somos</a>
+      <a href="https://docs.google.com/forms/d/e/1FAIpQLSf0N-QRCae5XlYT5N7l_I6ZDhpMIEP4I5SInj2jCAUiG7ltmg/viewform?usp=dialog" target="_blank" rel="noopener">Formulario</a>
+      <a class="btn" href="#contacto">Contacto</a>
+    </nav>
+  </div>
+</header>
+
+<main>
+<!-- ============ PORTADA ============ -->
+<section class="hero" id="inicio" aria-labelledby="t-hero">
+  <canvas class="hero-thread" id="heroThread" aria-hidden="true"></canvas>
+  <svg class="geo" data-depth="18" style="right:-6vw;top:9%;width:min(34vw,470px);overflow:visible;opacity:.13" viewBox="0 0 100 100" aria-hidden="true"><polygon points="50,0 70,6 88,22 100,40 91,58 97,74 80,90 58,86 50,100 30,88 22,70 8,64 14,42 4,28 26,14 38,22" fill="#efead8"/></svg>
+  <div class="wrap">
+    <h1 class="mega" id="t-hero" aria-label="Caos Media">
+      <span class="mega-row chaos" aria-hidden="true"><span style="--i:0">C</span><span style="--i:1">A</span><span style="--i:2">O</span><span style="--i:3">S</span></span>
+      <span class="mega-row r2" aria-hidden="true">Media</span>
+    </h1>
+    <div class="hero-foot">
+      <div>
+        <p class="hero-tag">Hacemos sentido<br>del caos</p>
+        <p class="hero-sub">Agencia independiente de comunicación digital y producción audiovisual.</p>
+      </div>
+      <div class="hero-cta">
+        <a class="btn btn-k" href="#portfolio">Ver portfolio</a>
+        <a class="btn btn-line" href="#contacto">Contanos tu caos</a>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ============ QUÉ HACEMOS ============ -->
+<section class="band yellow" id="que-hacemos" aria-labelledby="t-que">
+  <div class="edge melt fk ma" aria-hidden="true"><i></i></div>
+  <div class="wrap">
+    <h2 class="h2" id="t-que">Qué hacemos</h2>
+    <div class="about">
+      <div class="panel logo"><img src="assets/tx/logo-caos.webp" alt="Caos Media" width="885" height="694"></div>
+      <div>
+        <p class="lede">Tomamos tu caos, y lo transformamos en ideas, posteos y estrategia.</p>
+        <div class="copy" style="margin-top:clamp(20px,3vw,40px)">
+          <p>Tu caos no es obstáculo, sino posibilidades infinitas de creación.</p>
+          <p>Analizamos dónde está la marca, a quién quiere llegar y qué quiere conseguir. A partir de eso desarrollamos una estrategia de comunicación y contenido, gestionamos sus redes, medimos resultados y ajustamos el rumbo en función de los datos.</p>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ============ SERVICIOS ============ -->
+<section class="band cream" id="servicios" aria-labelledby="t-serv">
+  <div class="edge melt fy mb" aria-hidden="true"><i></i></div>
+  <div class="wrap">
+    <h2 class="h2" id="t-serv">Servicios</h2>
+    <div class="cards">
+      <article class="card">
+        <svg class="ico" viewBox="0 0 52 52" aria-hidden="true"><circle cx="26" cy="26" r="23" fill="#e0d761" stroke="#010000" stroke-width="3"/></svg>
+        <h3 class="h3">Estrategia</h3>
+        <ul><li>Estrategia de comunicación digital</li><li>Análisis de audiencia</li><li>Investigación de competencia</li><li>Definición de objetivos</li><li>Pilares de contenido</li><li>Calendario editorial</li><li>Estrategia de campañas</li></ul>
+      </article>
+      <article class="card">
+        <svg class="ico" viewBox="0 0 52 52" aria-hidden="true"><path d="M26 4 49 47H3Z" fill="#e0d761" stroke="#010000" stroke-width="3" stroke-linejoin="round"/></svg>
+        <h3 class="h3">Redes sociales</h3>
+        <ul><li>Community management</li><li>Gestión de Redes (Ig, Facebook, Tik Tok, Twitter, Linkedin)</li><li>Planificación de contenido</li><li>Diseño de publicaciones</li><li>Copywriting</li><li>Moderación y comunidad</li><li>Programación/publicación</li></ul>
+      </article>
+      <article class="card">
+        <svg class="ico" viewBox="0 0 52 52" aria-hidden="true"><rect x="4" y="4" width="44" height="44" fill="#e0d761" stroke="#010000" stroke-width="3"/></svg>
+        <h3 class="h3">Publicidad &amp; performance</h3>
+        <ul><li>Meta Ads, Google Analytics</li><li>Campañas de lanzamiento</li><li>Campañas de posicionamiento</li><li>Campañas de refuerzo</li><li>Segmentación</li><li>Configuración y seguimiento</li><li>Análisis de resultados</li></ul>
+      </article>
+      <article class="card">
+        <svg class="ico" viewBox="0 0 52 52" aria-hidden="true"><path d="M3 40A23 23 0 0 1 49 40Z" fill="#e0d761" stroke="#010000" stroke-width="3" stroke-linejoin="round"/></svg>
+        <h3 class="h3">Producción audiovisual</h3>
+        <ul><li>Fotografía</li><li>Filmación</li><li>Edición de video</li><li>Edición fotográfica</li><li>Contenido para campañas</li><li>Adaptación de piezas</li></ul>
+      </article>
+    </div>
+  </div>
+</section>
+
+<!-- ============ PORTFOLIO ============ -->
+<section class="band yellow" id="portfolio" aria-labelledby="t-port">
+  <div class="edge melt fc ma fl" aria-hidden="true"><i></i></div>
+  <div class="wrap">
+    <h2 class="h2" id="t-port">Portfolio</h2>
+    <div class="tabs" role="tablist" aria-label="Secciones del portfolio">
+      <button class="tab" role="tab" id="tab-fr" aria-controls="pan-fr" aria-selected="true">Flyers y reels <small>16</small></button>
+      <button class="tab" role="tab" id="tab-fo" aria-controls="pan-fo" aria-selected="false" tabindex="-1">Fotos <small>18</small></button>
+      <button class="tab" role="tab" id="tab-kit" aria-controls="pan-kit" aria-selected="false" tabindex="-1">Kit de marca <small>2</small></button>
+      <button class="tab" role="tab" id="tab-me" aria-controls="pan-me" aria-selected="false" tabindex="-1">Métricas <small>4</small></button>
+      <button class="tab" role="tab" id="tab-vi" aria-controls="pan-vi" aria-selected="false" tabindex="-1">Videos <small>4</small></button>
+    </div>
+
+    <div role="tabpanel" id="pan-fr" aria-labelledby="tab-fr">
+      <div class="sub"><h3 class="h3">Flyers</h3><p>10 piezas</p></div>
+      <div class="masonry" id="gFlyers"></div>
+      <div class="sub gap"><h3 class="h3">Reels</h3><p>6 piezas</p></div>
+      <div class="reels" id="gReels"></div>
+    </div>
+
+    <div role="tabpanel" id="pan-fo" aria-labelledby="tab-fo" hidden>
+      <div class="sessions" id="gFotos"></div>
+    </div>
+
+    <div role="tabpanel" id="pan-kit" aria-labelledby="tab-kit" hidden>
+      <div class="kit-switch" id="kitSwitch">
+        <button class="chip" data-kit="a" aria-pressed="true">Astravan</button>
+        <button class="chip" data-kit="b" aria-pressed="false">Astravan DJ</button>
+      </div>
+      <div class="viewer" id="viewer" tabindex="0" aria-label="Visor del kit de marca">
+        <img id="vImg" alt="">
+        <button class="vbtn prev" id="vPrev" aria-label="Página anterior"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"><path d="M15 4 7 12l8 8"/></svg></button>
+        <button class="vbtn next" id="vNext" aria-label="Página siguiente"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"><path d="m9 4 8 8-8 8"/></svg></button>
+        <span class="vcount" id="vCount"></span>
+      </div>
+      <div class="thumbs" id="vThumbs"></div>
+      <p class="kit-note" id="kitNote"></p>
+    </div>
+
+    <div role="tabpanel" id="pan-me" aria-labelledby="tab-me" hidden>
+      <div class="metrics" id="gMetrics"></div>
+    </div>
+
+    <div role="tabpanel" id="pan-vi" aria-labelledby="tab-vi" hidden>
+      <div class="sub"><h3 class="h3">Backstage</h3><p>Detrás de cámara de las filmaciones y sesiones</p></div>
+      <div class="backstage" id="gBack"></div>
+    </div>
+  </div>
+</section>
+
+<!-- ============ CÓMO TRABAJAMOS ============ -->
+<section class="band black" id="como-trabajamos" aria-labelledby="t-como">
+  <div class="edge melt fy mb fl" aria-hidden="true"><i></i></div>
+  <div class="tx scr" aria-hidden="true" style="background-image:url(assets/tx/curvas.webp);opacity:.32;--mh:linear-gradient(to right,transparent 30%,#000 80%)"></div>
+  <div class="wrap">
+    <h2 class="h2" id="t-como" style="color:var(--cream)">Cómo trabajamos</h2>
+    <div class="stepswrap" id="steps"><div class="tower" aria-hidden="true"></div>
+    <ol class="steps">
+      <li class="step"><span class="node" aria-hidden="true"></span><div><h3><em>01</em>Conocemos</h3><p>Entendemos la marca, su público, objetivos y contexto.</p></div></li>
+      <li class="step"><span class="node" aria-hidden="true"></span><div><h3><em>02</em>Analizamos</h3><p>Investigamos su comunicación actual, competencia y oportunidades.</p></div></li>
+      <li class="step"><span class="node" aria-hidden="true"></span><div><h3><em>03</em>Planificamos</h3><p>Definimos estrategia, contenidos, calendario y campañas.</p></div></li>
+      <li class="step"><span class="node" aria-hidden="true"></span><div><h3><em>04</em>Ejecutamos</h3><p>Diseñamos, redactamos, publicamos, gestionamos y, cuando corresponde, producimos contenido.</p></div></li>
+      <li class="step"><span class="node" aria-hidden="true"></span><div><h3><em>05</em>Medimos</h3><p>Analizamos los resultados y utilizamos los datos para ajustar la estrategia.</p></div></li>
+    </ol></div>
+  </div>
+</section>
+
+<!-- ============ PAQUETES ============ -->
+<section class="band cream" id="paquetes" aria-labelledby="t-paq">
+  <div class="edge melt fk ma" aria-hidden="true"><i></i></div>
+  <div class="wrap">
+    <h2 class="h2" id="t-paq">Paquetes</h2>
+    <div class="tiers">
+      <article class="tier">
+        <header><h3 class="h3">Esencial</h3><p class="price">$375.000<small>por mes</small></p></header>
+        <div class="body">
+          <ul><li><span>Posteos</span><b>4</b></li><li><span>Stories</span><b>4</b></li></ul>
+          <p>Para marcas que necesitan empezar a ordenar su presencia digital.</p>
+        </div>
+      </article>
+      <article class="tier">
+        <header><h3 class="h3">Medio</h3><p class="price">$500.000<small>por mes</small></p></header>
+        <div class="body">
+          <ul><li><span>Posteos</span><b>9</b></li><li><span>Stories</span><b>9</b></li></ul>
+          <p>Para marcas que buscan una estrategia de contenido más activa.</p>
+        </div>
+      </article>
+      <article class="tier">
+        <header><h3 class="h3">Integral</h3><p class="price">$800.000<small>por mes</small></p></header>
+        <div class="body">
+          <ul><li><span>Posteos</span><b>18</b></li><li><span>Stories</span><b>18</b></li></ul>
+          <p>Para marcas que quieren delegar su comunicación digital.</p>
+        </div>
+      </article>
+    </div>
+    <p class="note">Cantidad máxima de publicaciones por mes. Cada paquete incluye 1 sola red social.</p>
+
+    <div class="callout">
+      <svg viewBox="0 0 48 48" aria-hidden="true"><circle cx="24" cy="24" r="21" fill="#010000"/><path d="M24 13v14" stroke="#e0d761" stroke-width="4" stroke-linecap="round"/><circle cx="24" cy="34" r="2.6" fill="#e0d761"/></svg>
+      <span>Los planes son orientativos y pueden adaptarse a las necesidades de cada marca.</span>
+    </div>
+
+    <div class="duo">
+      <div>
+        <h3 class="h3">Personalizado</h3>
+        <p>Seleccioná individualmente los servicios que quieras y hacemos tu presupuesto ad hoc.</p>
+        <details><summary>Diseño del plan mensual de contenidos</summary><div class="in">
+          <p><b>Estrategia:</b> de marketing digital, de comunicación, de contenidos, de redes sociales, posicionamiento de marca, lanzamiento, crecimiento, generación de leads, conversión, fidelización.</p>
+          <p><b>Investigación:</b> de mercado, análisis de competencia, análisis de tendencias, investigación de audiencia, segmentación de públicos, auditoría de marca, auditoría de contenidos, análisis de posicionamiento.</p>
+          <p><b>Consultoría:</b> de marketing, de redes sociales, de contenidos.</p></div></details>
+        <details><summary>Planificación y diseño gráfico de publicaciones en redes sociales</summary><div class="in"><p>Desarrollo de ideas, conceptualización de contenidos, calendario de contenidos, posts, carruseles, stories, thumbnails, banners, flyers.</p></div></details>
+        <details><summary>Copywriting</summary><div class="in"><p>Redacción de descripciones, publicaciones de venta, guiones, storytelling, textos publicitarios, textos para landing pages, textos para newsletters.</p></div></details>
+        <details><summary>Edición de video y fotografía</summary><div class="in"><p>Selección y curación del material, montaje, efectos gráficos/visuales, retoque de color.</p></div></details>
+        <details><summary>Gestión de comunidades</summary><div class="in"><p>Interacción con seguidores y respuesta a comentarios.</p></div></details>
+        <details><summary>Plan completo de redes sociales (una sola vez)</summary><div class="in"><p>Estudio de público objetivo, definición de objetivos, plan de alcance y promoción.</p></div></details>
+      </div>
+      <div>
+        <h3 class="h3">Extras</h3>
+        <ul class="plain">
+          <li>Publicidad<span>Meta Ads, Tik Tok, X (Twitter), Linkedin, Google Business</span></li>
+          <li>Jornadas de producción de filmación</li>
+          <li>Jornadas de producción fotográfica</li>
+          <li>Atención al cliente<span>Respuestas personalizadas a inbox y programación de bots con respuestas automáticas</span></li>
+          <li>Branding<span>Identidad, identidad visual, logotipo, isotipo, tipografías, paleta cromática, moodboards, manual de identidad, rebranding, voz de marca, personalidad de marca, tono de comunicación</span></li>
+        </ul>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ============ QUIÉNES SOMOS ============ -->
+<section class="band yellow" id="quienes-somos" aria-labelledby="t-quien">
+  <div class="edge melt fc mb" aria-hidden="true"><i></i></div>
+  <div class="wrap">
+    <h2 class="h2" id="t-quien">Quiénes somos</h2>
+    <div class="team">
+      <div>
+        <p class="lede">Una agencia independiente de comunicación digital y producción audiovisual.</p>
+        <div class="copy" style="margin-top:clamp(20px,3vw,40px)">
+          <p>Somos Aye y Guido, profesionales vinculados a la comunicación, el marketing y la producción audiovisual. Trabajamos combinando estrategia, creatividad y análisis para ayudar a las marcas a construir una presencia digital coherente y efectiva.</p>
+        </div>
+      </div>
+      <div class="people">
+        <figure class="person"><div class="ol"><div class="ph"><img src="assets/equipo/aye.webp" alt="Aye" width="826" height="1280" loading="lazy" style="object-position:50% 30%"><b>Aye</b></div></div></figure>
+        <figure class="person"><div class="ol"><div class="ph"><img src="assets/equipo/guido.webp" alt="Guido" width="663" height="960" loading="lazy" style="object-position:50% 28%"><b>Guido</b></div></div></figure>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ============ CONTACTO ============ -->
+<section class="band black" id="contacto" aria-labelledby="t-cont" style="--edge-h:clamp(160px,24vw,360px)">
+  <div class="edge melt fy ma fl" aria-hidden="true"><i></i></div>
+  <div class="tx scr" aria-hidden="true" style="background-image:url(assets/tx/barrido.webp);opacity:.22;--mh:linear-gradient(to right,transparent 35%,#000)"></div>
+  <div class="wrap">
+    <div class="ribbon" aria-hidden="true"><span>Le damos sentido a tu caos</span></div>
+    <h2 class="h2" id="t-cont" style="color:var(--yellow)">Contacto</h2>
+    <ul class="links" id="links">
+      <li><a href="https://docs.google.com/forms/d/e/1FAIpQLSf0N-QRCae5XlYT5N7l_I6ZDhpMIEP4I5SInj2jCAUiG7ltmg/viewform?usp=dialog" target="_blank" rel="noopener"><span>Pedí tu presupuesto</span><small>Completá el formulario</small></a></li>
+      <li><a href="https://www.instagram.com/caosmedia" target="_blank" rel="noopener"><span>Instagram</span><small>@caosmedia</small></a></li>
+      <li><a href="https://www.linkedin.com/company/caos-media/" target="_blank" rel="noopener"><span>Linkedin</span><small>Caos Media</small></a></li>
+    </ul>
+    <div class="foot"><b>Caos Media</b><span>Hacemos sentido del caos</span><span>© 2026 Caos Media. Todos los derechos reservados. Prohibida la reproducción total o parcial de este contenido sin autorización.</span></div>
+  </div>
+</section>
+</main>
+
+<div class="lb" id="lb" role="dialog" aria-modal="true" aria-label="Visor" hidden>
+  <button class="x" id="lbX" aria-label="Cerrar"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="3" stroke-linecap="round"><path d="m5 5 14 14M19 5 5 19"/></svg></button>
+  <button class="p" id="lbP" aria-label="Anterior"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"><path d="M15 4 7 12l8 8"/></svg></button>
+  <button class="n" id="lbN" aria-label="Siguiente"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"><path d="m9 4 8 8-8 8"/></svg></button>
+  <figure class="lb-stage" id="lbStage"></figure>
+  <p class="lb-cap" id="lbCap"></p>
+</div>
+
+<script>
+(function(){
+"use strict";
+const FLYERS=[{"src":"assets/flyers/f01.webp","thumb":"assets/flyers/f01-t.webp","w":1333,"h":2000,"title":"Vestigia, “No te lo podemos contar”","client":"Astravan × Aderate"},{"src":"assets/flyers/f02.webp","thumb":"assets/flyers/f02-t.webp","w":1080,"h":1350,"title":"El horror de no ser vista","client":"Aderate"},{"src":"assets/flyers/f03.webp","thumb":"assets/flyers/f03-t.webp","w":1080,"h":1350,"title":"Hot Miguella","client":"Miguella Plus"},{"src":"assets/flyers/f07.webp","thumb":"assets/flyers/f07-t.webp","w":1080,"h":1350,"title":"Taller de Filosofía","client":"Espacio Psique"},{"src":"assets/flyers/f08.webp","thumb":"assets/flyers/f08-t.webp","w":1080,"h":1920,"title":"Taller de Escritura Creativa","client":"Espacio Psique"},{"src":"assets/flyers/f09.webp","thumb":"assets/flyers/f09-t.webp","w":1080,"h":1350,"title":"Rescatando la ternura, café literario","client":""},{"src":"assets/flyers/f10.webp","thumb":"assets/flyers/f10-t.webp","w":1080,"h":1920,"title":"Diplomatura en armonización facial","client":"Dr. Juan Carlos Soto"},{"src":"assets/flyers/f11.webp","thumb":"assets/flyers/f11-t.webp","w":1080,"h":1350,"title":"Leonardo da Vinci, taller y charla","client":"Espacio Psique"},{"src":"assets/flyers/f12.webp","thumb":"assets/flyers/f12-t.webp","w":1080,"h":1080,"title":"Nuevos descuentos","client":"Dr. Juan Carlos Soto"},{"src":"assets/flyers/f13.webp","thumb":"assets/flyers/f13-t.webp","w":1080,"h":1350,"title":"Aye Cores, diseño y dirección creativa","client":""}],REELS=[{"src":"assets/video/reel-astravan.mp4","poster":"assets/poster/reel-astravan.webp","pw":540,"ph":960,"title":"Astravan","client":"Astravan DJ","dur":43.8},{"src":"assets/video/reel-dj-1.mp4","poster":"assets/poster/reel-dj-1.webp","pw":540,"ph":960,"title":"DJ en cabina","client":"Astravan DJ","dur":37.6},{"src":"assets/video/reel-dj-cara.mp4","poster":"assets/poster/reel-dj-cara.webp","pw":540,"ph":960,"title":"DJ a cámara","client":"Astravan DJ","dur":27.4},{"src":"assets/video/reel-soto-bruxismo.mp4","poster":"assets/poster/reel-soto-bruxismo.webp","pw":540,"ph":960,"title":"Bruxismo y botox","client":"Dr. Juan Carlos Soto","dur":81.9},{"src":"assets/video/reel-soto-2.mp4","poster":"assets/poster/reel-soto-2.webp","pw":540,"ph":960,"title":"Consejos del Dr. Soto","client":"Dr. Juan Carlos Soto","dur":30.4},{"src":"assets/video/reel-psique.mp4","poster":"assets/poster/reel-psique.webp","pw":540,"ph":676,"title":"Día del psicólogo","client":"Espacio Psique","dur":10.0}],BACK=[{"src":"assets/video/back-rodaje-1.mp4","poster":"assets/poster/back-rodaje-1.webp","pw":540,"ph":960,"title":"Rodaje con el Dr. Soto","client":"Dr. Juan Carlos Soto","dur":6.8},{"src":"assets/video/back-rodaje-2.mp4","poster":"assets/poster/back-rodaje-2.webp","pw":540,"ph":960,"title":"Preparando la toma","client":"Dr. Juan Carlos Soto","dur":7.4},{"src":"assets/video/back-escritura.mp4","poster":"assets/poster/back-escritura.webp","pw":540,"ph":960,"title":"Taller de escritura creativa","client":"Espacio Psique","dur":13.0}],SESSIONS=[{"name":"Sesión 1","items":[{"src":"assets/fotos/p01.webp","thumb":"assets/fotos/p01-t.webp","w":3456,"h":5184,"n":1},{"src":"assets/fotos/p02.webp","thumb":"assets/fotos/p02-t.webp","w":3177,"h":4766,"n":2},{"src":"assets/fotos/p03.webp","thumb":"assets/fotos/p03-t.webp","w":3201,"h":4802,"n":3},{"src":"assets/fotos/p04.webp","thumb":"assets/fotos/p04-t.webp","w":2780,"h":4170,"n":4},{"src":"assets/fotos/p05.webp","thumb":"assets/fotos/p05-t.webp","w":3456,"h":5184,"n":5},{"src":"assets/fotos/p06.webp","thumb":"assets/fotos/p06-t.webp","w":3456,"h":5184,"n":6},{"src":"assets/fotos/p07.webp","thumb":"assets/fotos/p07-t.webp","w":3325,"h":4987,"n":7},{"src":"assets/fotos/p08.webp","thumb":"assets/fotos/p08-t.webp","w":3456,"h":5184,"n":8},{"src":"assets/fotos/p09.webp","thumb":"assets/fotos/p09-t.webp","w":3456,"h":5184,"n":9},{"src":"assets/fotos/p10.webp","thumb":"assets/fotos/p10-t.webp","w":3456,"h":5184,"n":10}]},{"name":"Sesión 2","items":[{"src":"assets/fotos/p11.webp","thumb":"assets/fotos/p11-t.webp","w":3456,"h":5184,"n":11},{"src":"assets/fotos/p12.webp","thumb":"assets/fotos/p12-t.webp","w":3456,"h":5184,"n":12},{"src":"assets/fotos/p13.webp","thumb":"assets/fotos/p13-t.webp","w":3456,"h":5184,"n":13},{"src":"assets/fotos/p14.webp","thumb":"assets/fotos/p14-t.webp","w":3456,"h":5184,"n":14},{"src":"assets/fotos/p15.webp","thumb":"assets/fotos/p15-t.webp","w":3294,"h":4941,"n":15}]},{"name":"Sesión 3","items":[{"src":"assets/fotos/p16.webp","thumb":"assets/fotos/p16-t.webp","w":4000,"h":6000,"n":16},{"src":"assets/fotos/p17.webp","thumb":"assets/fotos/p17-t.webp","w":4000,"h":6000,"n":17},{"src":"assets/fotos/p18.webp","thumb":"assets/fotos/p18-t.webp","w":4000,"h":6000,"n":18}]}],GIF={"src":"assets/gif/backstage-sesion.gif","w":360,"h":640,"alt":"Backstage de una sesión de fotos: la fotógrafa dirige a una modelo sentada en una silla","tag":"Sesión de fotos"},KIT={a:17,b:16},METRICS=[{"tag":"Caso 01","where":"DJ / música electrónica. Agosto 2026, 30 días","big":{"v":667},"bigLabel":"seguidores nuevos","bigSub":"Crecimiento orgánico, sin pauta","rows":[["Visualizaciones",{"v":163.4,"dec":1,"suf":" mil"}],["Piezas publicadas",{"v":109}],["Período","4 ago - 2 sep"]],"hl":["107 seguidores de un solo reel","16% del crecimiento del mes, 20.091 personas alcanzadas"]},{"tag":"Caso 02","where":"Espacio Psique / psicoanálisis. Jun - sep 2026, 90 días","big":{"v":8.3,"dec":1,"pre":"+","suf":"%"},"bigLabel":"de crecimiento de comunidad","bigSub":"Unos 800 seguidores nuevos en 90 días","rows":[["Seguidores totales",{"v":10506}],["Visualizaciones (30 d)",{"v":159.8,"dec":1,"suf":" mil"}],["Piezas publicadas (30 d)",{"v":72}]],"hl":["151 cuentas en una sola publicación","El contenido con mejor rendimiento del período"]},{"tag":"Caso 02","where":"Espacio Psique / psicoanálisis. Una sola pieza","big":{"v":3090},"bigLabel":"seguidores de un solo reel","bigSub":"122.407 cuentas alcanzadas, 2,5% de conversión","rows":[["Reproducciones (IG + FB)",{"v":203486}],["Compartidos",{"v":3.1,"dec":1,"suf":" mil"}],["Guardados",{"v":2.6,"dec":1,"suf":" mil"}]],"hl":["Retención: 28 s de reproducción promedio","37,7% de omisiones, por debajo del promedio de la cuenta"]},{"tag":"Cuenta propia","where":"Aderate / contenido editorial. Una sola pieza","big":{"v":4.6,"dec":1,"suf":" M"},"bigLabel":"de reproducciones","bigSub":"1.779.063 cuentas alcanzadas","rows":[["Me gusta",{"v":22.2,"dec":1,"suf":" mil"}],["Compartidos",{"v":1.3,"dec":1,"suf":" mil"}],["Guardados",{"v":872}]],"hl":["Retención: 16 s de reproducción promedio","34,3% de omisiones, por debajo del promedio de la cuenta"]}];
+/* Datos de contacto: completá estos dos y aparecen en la sección Contacto. */
+const CONTACT={whatsapp:"",email:""};
+
+const $=(s,r=document)=>r.querySelector(s), $$=(s,r=document)=>Array.from(r.querySelectorAll(s));
+const RM=matchMedia("(prefers-reduced-motion: reduce)").matches;
+const COL={y:[224,215,97],k:[1,0,0],c:[239,234,216]};
+const ICON_PLAY='<svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M6 3.5v17L21 12z"/></svg>';
+function rng(a){return function(){a|=0;a=a+0x6D2B79F5|0;let t=Math.imul(a^a>>>15,1|a);t=t+Math.imul(t^t>>>7,61|t)^t;return((t^t>>>14)>>>0)/4294967296}}
+function noise1(n,r,scale){const k=Math.ceil(n/scale)+2,v=Array.from({length:k},()=>r()),o=new Float32Array(n);for(let i=0;i<n;i++){const x=i/scale,i0=Math.floor(x),f=x-i0,s=f*f*(3-2*f);o[i]=v[i0]*(1-s)+v[i0+1]*s}return o}
+const sm=t=>{t=Math.max(0,Math.min(1,t));return t*t*(3-2*t)};
+const esc=s=>String(s).replace(/[&<>"]/g,c=>({"&":"&amp;","<":"&lt;",">":"&gt;",'"':"&quot;"}[c]));
+const mmss=s=>Math.floor(s/60)+":"+String(Math.round(s%60)).padStart(2,"0");
+
+/* ---------- granulado: bordes entre secciones ---------- */
+function drawEdge(c,idx){
+  const cell=3,w=c.clientWidth,h=c.clientHeight;if(!w||!h)return;
+  const cw=Math.ceil(w/cell),ch=Math.ceil(h/cell);c.width=cw;c.height=ch;
+  const ctx=c.getContext("2d"),img=ctx.createImageData(cw,ch),d=img.data;
+  const from=COL[c.dataset.from],to=COL[c.dataset.to],amp=+c.dataset.amp||1,r=rng(900+idx*131);
+  const s1=noise1(cw,r,4),s2=noise1(cw,r,22),s3=noise1(cw,r,80);
+  for(let x=0;x<cw;x++){
+    const sx=(s1[x]*.2+s2[x]*.4+s3[x]*.4)-.5;
+    for(let y=0;y<ch;y++){
+      const t=y/(ch-1),shift=sx*amp*Math.sin(Math.PI*t)*1.5,p=sm(t+shift),k=r()<p?to:from,o=(y*cw+x)*4;
+      d[o]=k[0];d[o+1]=k[1];d[o+2]=k[2];d[o+3]=255;
+    }
+  }
+  ctx.putImageData(img,0,0);
+}
+function drawPanel(c){
+  const cell=3,w=c.clientWidth,h=c.clientHeight;if(!w||!h)return;
+  const cw=Math.ceil(w/cell),ch=Math.ceil(h/cell);c.width=cw;c.height=ch;
+  const ctx=c.getContext("2d"),img=ctx.createImageData(cw,ch),d=img.data,r=rng(7);
+  const a=noise1(cw,r,3),b=noise1(cw,r,13),e=noise1(cw,r,46),g=noise1(ch,r,38);
+  for(let x=0;x<cw;x++){
+    const v=a[x]*.14+b[x]*.36+e[x]*.5;
+    for(let y=0;y<ch;y++){
+      const L=sm((v-.28)/.42)*(.62+.38*g[y]),on=r()<L,o=(y*cw+x)*4;
+      d[o]=on?239:1;d[o+1]=on?234:0;d[o+2]=on?216:0;d[o+3]=255;
+    }
+  }
+  ctx.putImageData(img,0,0);
+}
+
+/* ---------- hilos ---------- */
+function scribble(ctx,w,h,o){
+  const N=2200,cx=w*o.cx,cy=h*o.cy,ax=w*o.ax,ay=h*o.ay,P=o.p,pts=[];
+  for(let i=0;i<N;i++){
+    const t=i/N*o.turns;
+    pts.push([cx+ax*(.62*Math.sin(P[0]*t+P[4])+.38*Math.sin(P[1]*t+P[5])),cy+ay*(.6*Math.sin(P[2]*t+P[6])+.4*Math.sin(P[3]*t+P[7]))]);
+  }
+  return pts;
+}
+function lorenz(w,h,o){
+  const s=10,r=28,b=8/3,dt=.0055,f=(x,y,z)=>[s*(y-x),x*(r-z)-y,x*y-b*z];
+  let x=.1,y=0,z=0;const out=[];
+  for(let i=0;i<8600;i++){
+    const a=f(x,y,z),b2=f(x+dt/2*a[0],y+dt/2*a[1],z+dt/2*a[2]),c=f(x+dt/2*b2[0],y+dt/2*b2[1],z+dt/2*b2[2]),d=f(x+dt*c[0],y+dt*c[1],z+dt*c[2]);
+    x+=dt/6*(a[0]+2*b2[0]+2*c[0]+d[0]);y+=dt/6*(a[1]+2*b2[1]+2*c[1]+d[1]);z+=dt/6*(a[2]+2*b2[2]+2*c[2]+d[2]);
+    if(i>=600&&i%2===0)out.push([w*o.cx+(x/21)*w*o.ax,h*o.cy+((25-z)/24)*h*o.ay]);
+  }
+  return out;
+}
+function heroThread(){
+  const cv=$("#heroThread"),hero=$("#inicio");if(!cv)return;
+  let raf=0,pts=[],W=0,H=0,dpr=1;
+  function build(){
+    dpr=Math.min(2,devicePixelRatio||1);W=hero.clientWidth;H=hero.clientHeight;cv.width=W*dpr;cv.height=H*dpr;
+    const narrow=W<760;
+    pts=[{lw:1,pts:lorenz(W,H,narrow?{cx:.62,cy:.24,ax:.38,ay:.17}:{cx:.8,cy:.47,ax:.18,ay:.36})}];
+  }
+  function paint(prog){
+    const ctx=cv.getContext("2d");ctx.setTransform(dpr,0,0,dpr,0,0);ctx.clearRect(0,0,W,H);ctx.lineJoin="round";ctx.lineCap="round";
+    pts.forEach(t=>{ctx.beginPath();const g=ctx.createLinearGradient(W*.5,0,W*.98,0);g.addColorStop(0,"rgba(224,215,97,0)");g.addColorStop(1,"rgba(224,215,97,.55)");ctx.strokeStyle=g;ctx.lineWidth=t.lw;const n=Math.floor(t.pts.length*prog);for(let i=0;i<n;i++){const p=t.pts[i];i?ctx.lineTo(p[0],p[1]):ctx.moveTo(p[0],p[1])}ctx.stroke()});
+  }
+  function run(){
+    cancelAnimationFrame(raf);build();
+    if(RM){paint(1);return}
+    const t0=performance.now(),dur=3400;
+    raf=requestAnimationFrame(function f(now){const p=Math.min(1,(now-t0)/dur);paint(1-Math.pow(1-p,3));if(p<1)raf=requestAnimationFrame(f)});
+  }
+  run();let to;addEventListener("resize",()=>{clearTimeout(to);to=setTimeout(()=>{build();paint(1)},180)});
+  if(!RM){hero.addEventListener("pointermove",e=>{const r=hero.getBoundingClientRect(),x=(e.clientX-r.left)/r.width-.5,y=(e.clientY-r.top)/r.height-.5;$$(".geo",hero).forEach(g=>{const d=+g.dataset.depth||0;g.style.transform="translate("+(x*d)+"px,"+(y*d)+"px)"});cv.style.transform="translate("+(x*-14)+"px,"+(y*-10)+"px)"})}
+}
+
+/* ---------- ruido de film y partículas ---------- */
+function filmGrain(){
+  const c=document.createElement("canvas");c.width=c.height=180;const x=c.getContext("2d"),im=x.createImageData(180,180),r=rng(3);
+  for(let i=0;i<180*180;i++){const v=r(),o=i*4,w=v>.5;im.data[o]=w?239:1;im.data[o+1]=w?234:0;im.data[o+2]=w?216:0;im.data[o+3]=Math.floor(r()*r()*40)}
+  x.putImageData(im,0,0);$("#grain").style.backgroundImage="url("+c.toDataURL()+")";
+  if(RM)$("#grain").style.animation="none";
+}
+function dust(){
+  const cv=$("#dust"),ctx=cv.getContext("2d");let W,H,dpr,ps=[],mx=-999,my=-999;
+  function size(){dpr=Math.min(2,devicePixelRatio||1);W=innerWidth;H=innerHeight;cv.width=W*dpr;cv.height=H*dpr;ctx.setTransform(dpr,0,0,dpr,0,0)}
+  size();addEventListener("resize",size);
+  const n=Math.round(Math.min(110,W*H/14000)),r=Math.random;
+  for(let i=0;i<n;i++)ps.push({x:r()*W,y:r()*H,s:.7+r()*1.8,vx:(r()-.5)*.12,vy:(r()-.5)*.12,a:.25+r()*.5,tw:r()*6,c:r()<.5?"1,0,0":"239,234,216"});
+  addEventListener("pointermove",e=>{mx=e.clientX;my=e.clientY},{passive:true});
+  function frame(t){
+    ctx.clearRect(0,0,W,H);
+    for(const p of ps){
+      if(!RM){p.x+=p.vx;p.y+=p.vy;const dx=p.x-mx,dy=p.y-my,d2=dx*dx+dy*dy;if(d2<14400){const f=(1-d2/14400)*1.4,d=Math.sqrt(d2)||1;p.x+=dx/d*f;p.y+=dy/d*f}
+        if(p.x<0)p.x=W;if(p.x>W)p.x=0;if(p.y<0)p.y=H;if(p.y>H)p.y=0}
+      const al=p.a*(.6+.4*Math.sin(t/700+p.tw));ctx.fillStyle="rgba("+p.c+","+al.toFixed(3)+")";ctx.fillRect(p.x,p.y,p.s,p.s);
+    }
+    if(!RM)requestAnimationFrame(frame);
+  }
+  requestAnimationFrame(frame);
+}
+
+/* ---------- visor ---------- */
+const lb=$("#lb"),stage=$("#lbStage"),cap=$("#lbCap");let grp=[],gi=0,lastFocus=null;
+function lbShow(){
+  const it=grp[gi];stage.innerHTML="";
+  if(it.type==="video"){const v=document.createElement("video");v.controls=true;v.autoplay=true;v.playsInline=true;v.poster=it.poster||"";v.src=it.src;v.style.aspectRatio=it.ar;v.style.maxHeight="100%";stage.appendChild(v)}
+  else{const im=new Image();im.alt=it.title;im.src=it.src;stage.appendChild(im)}
+  cap.innerHTML="<span>"+esc(it.title)+"</span>"+(it.sub?"<small>"+esc(it.sub)+"</small>":"");
+  const many=grp.length>1;$("#lbP").hidden=!many;$("#lbN").hidden=!many;
+}
+function lbOpen(g,i){grp=g;gi=i;lastFocus=document.activeElement;lb.hidden=false;document.documentElement.style.overflow="hidden";lbShow();$("#lbX").focus()}
+function lbClose(){lb.hidden=true;stage.innerHTML="";document.documentElement.style.overflow="";if(lastFocus)lastFocus.focus()}
+function lbStep(d){gi=(gi+d+grp.length)%grp.length;lbShow()}
+$("#lbX").onclick=lbClose;$("#lbP").onclick=()=>lbStep(-1);$("#lbN").onclick=()=>lbStep(1);
+lb.addEventListener("click",e=>{if(e.target===lb||e.target===stage)lbClose()});
+addEventListener("keydown",e=>{if(lb.hidden)return;if(e.key==="Escape")lbClose();if(e.key==="ArrowLeft")lbStep(-1);if(e.key==="ArrowRight")lbStep(1)});
+
+/* ---------- portfolio ---------- */
+function tile(it,i,g,cls){
+  const b=document.createElement("button");b.className="tile";b.setAttribute("aria-label","Ver "+it.title);
+  b.innerHTML='<img loading="lazy" decoding="async" width="'+it.w+'" height="'+it.h+'" src="'+it.thumb+'" alt="'+esc(it.title)+'"><span class="cap">'+esc(it.title)+(it.sub?"<br><span style='font-weight:400'>"+esc(it.sub)+"</span>":"")+"</span>";
+  b.onclick=()=>lbOpen(g,i);return b;
+}
+function buildFlyers(){
+  const g=FLYERS.map(f=>({type:"img",src:f.src,thumb:f.thumb,w:f.w,h:f.h,title:f.title,sub:f.client}));
+  const box=$("#gFlyers");g.forEach((it,i)=>box.appendChild(tile(it,i,g)));
+}
+function reelCard(r,i,g){
+  const b=document.createElement("button");b.className="reel";b.setAttribute("aria-label","Reproducir "+r.title);
+  b.innerHTML='<span class="shot"><img loading="lazy" decoding="async" width="'+r.pw+'" height="'+r.ph+'" src="'+r.poster+'" alt="'+esc(r.title)+'"><span class="play">'+ICON_PLAY+'</span></span><span class="meta">'+esc(r.title)+'<small>'+esc(r.client)+" · "+mmss(r.dur)+"</small></span>";
+  b.onclick=()=>lbOpen(g,i);return b;
+}
+function buildReels(){
+  const g=REELS.map(r=>({type:"video",src:r.src,poster:r.poster,ar:r.pw+"/"+r.ph,title:r.title,sub:r.client}));
+  const box=$("#gReels");REELS.forEach((r,i)=>box.appendChild(reelCard(r,i,g)));
+}
+function buildFotos(){
+  const box=$("#gFotos");
+  SESSIONS.forEach(s=>{
+    const wrap=document.createElement("div");wrap.innerHTML='<div class="sub"><h3 class="h3">'+esc(s.name)+'</h3><p>'+s.items.length+' fotos</p></div><div class="masonry"></div>';
+    const g=s.items.map(f=>({type:"img",src:f.src,thumb:f.thumb,w:f.w,h:f.h,title:s.name,sub:"Foto "+f.n}));
+    const m=$(".masonry",wrap);g.forEach((it,i)=>m.appendChild(tile({...it,sub:""},i,g)));
+    box.appendChild(wrap);
+  });
+}
+function buildBack(){
+  const box=$("#gBack"),g=BACK.map(r=>({type:"video",src:r.src,poster:r.poster,ar:r.pw+"/"+r.ph,title:r.title,sub:r.client}));
+  const gif=document.createElement("div");gif.className="gif";gif.innerHTML='<img loading="lazy" decoding="async" width="'+GIF.w+'" height="'+GIF.h+'" src="'+GIF.src+'" alt="'+esc(GIF.alt)+'"><span class="tag">'+esc(GIF.tag)+"</span>";
+  box.appendChild(gif);
+  BACK.forEach((r,i)=>box.appendChild(reelCard(r,i,g)));
+}
+
+/* kit de marca */
+let kit="a",kp=0;
+const KIT_NOTE={a:"Kit de marca de Astravan. Logotipo, isotipo, paleta, tipografías, merch y recursos gráficos.",b:"Kit de marca de Astravan DJ. Logotipo, isotipo, paleta de colores, tipografía y merch."};
+function kitRender(){
+  const n=KIT[kit],pad=i=>String(i+1).padStart(2,"0");
+  $("#vImg").src="assets/kit/"+kit+pad(kp)+".webp";$("#vImg").alt="Kit de marca "+(kit==="a"?"Astravan":"Astravan DJ")+", página "+(kp+1);
+  $("#vCount").textContent=(kp+1)+" / "+n;
+  const tb=$("#vThumbs");$$("#vThumbs button").forEach((b,i)=>{b.setAttribute("aria-current",i===kp?"true":"false");if(i===kp&&tb.clientWidth)tb.scrollTo({left:b.offsetLeft-(tb.clientWidth-b.clientWidth)/2,behavior:RM?"auto":"smooth"})});
+}
+function kitBuild(){
+  const n=KIT[kit],box=$("#vThumbs");box.innerHTML="";
+  for(let i=0;i<n;i++){const b=document.createElement("button");b.setAttribute("aria-label","Ir a la página "+(i+1));b.innerHTML='<img loading="lazy" width="300" height="169" alt="" src="assets/kit/'+kit+String(i+1).padStart(2,"0")+'-t.webp">';b.onclick=()=>{kp=i;kitRender()};box.appendChild(b)}
+  $("#kitNote").textContent=KIT_NOTE[kit];kitRender();
+}
+function kitInit(){
+  $$("#kitSwitch .chip").forEach(c=>c.onclick=()=>{kit=c.dataset.kit;kp=0;$$("#kitSwitch .chip").forEach(x=>x.setAttribute("aria-pressed",x===c));kitBuild()});
+  $("#vPrev").onclick=()=>{kp=(kp+KIT[kit]-1)%KIT[kit];kitRender()};$("#vNext").onclick=()=>{kp=(kp+1)%KIT[kit];kitRender()};
+  $("#viewer").addEventListener("keydown",e=>{if(e.key==="ArrowLeft")$("#vPrev").click();if(e.key==="ArrowRight")$("#vNext").click()});
+  kitBuild();
+}
+
+/* métricas */
+function fmt(v,dec,pre,suf){let s=v.toFixed(dec);let [i,f]=s.split(".");i=i.replace(/\B(?=(\d{3})+(?!\d))/g,".");return (pre||"")+i+(f?","+f:"")+(suf||"")}
+function num(m,cls){return '<span class="'+cls+'" data-to="'+m.v+'" data-dec="'+(m.dec||0)+'" data-pre="'+(m.pre||"")+'" data-suf="'+esc(m.suf||"")+'">'+fmt(m.v,m.dec||0,m.pre,m.suf)+"</span>"}
+function buildMetrics(){
+  $("#gMetrics").innerHTML=METRICS.map(m=>'<article class="metric"><p class="who"><b>'+esc(m.tag)+"</b><span>"+esc(m.where)+"</span></p>"
+    +'<div>'+num(m.big,"big")+'<p class="what">'+esc(m.bigLabel)+(m.bigSub?"<small>"+esc(m.bigSub)+"</small>":"")+"</p></div>"
+    +'<ul class="rows">'+m.rows.map(r=>"<li><span>"+esc(r[0])+"</span><b>"+(r[1]&&typeof r[1]==="object"?num(r[1],"cnt"):esc(r[1]))+"</b></li>").join("")+"</ul>"
+    +'<div class="hl"><p class="t">'+esc(m.hl[0])+'</p><p class="s">'+esc(m.hl[1])+"</p></div></article>").join("");
+}
+function countUp(root){
+  $$("[data-to]",root).forEach(el=>{
+    const to=+el.dataset.to,dec=+el.dataset.dec,pre=el.dataset.pre,suf=el.dataset.suf,t0=performance.now(),dur=1100;
+    (function f(now){const p=Math.min(1,(now-t0)/dur),e=1-Math.pow(1-p,3);el.textContent=fmt(to*e,dec,pre,suf);if(p<1)requestAnimationFrame(f);else el.textContent=fmt(to,dec,pre,suf)})(t0);
+  });
+}
+let counted=false;
+function metricsSeen(){if(counted||RM)return;counted=true;countUp($("#gMetrics"))}
+
+/* pestañas */
+function tabsInit(){
+  const tabs=$$(".tab");
+  function sel(t,focus){
+    tabs.forEach(x=>{const on=x===t;x.setAttribute("aria-selected",on);x.tabIndex=on?0:-1;$("#"+x.getAttribute("aria-controls")).hidden=!on});
+    if(focus)t.focus();if(t.id==="tab-me")metricsSeen();document.dispatchEvent(new Event("tabshow"));
+  }
+  tabs.forEach((t,i)=>{t.onclick=()=>sel(t);t.addEventListener("keydown",e=>{let j=-1;if(e.key==="ArrowRight")j=(i+1)%tabs.length;if(e.key==="ArrowLeft")j=(i+tabs.length-1)%tabs.length;if(j>-1){e.preventDefault();sel(tabs[j],true)}})});
+}
+
+/* contacto */
+function contactInit(){
+  const ul=$("#links");
+  if(CONTACT.whatsapp){const n=CONTACT.whatsapp.replace(/\D/g,"");ul.insertAdjacentHTML("afterbegin",'<li><a href="https://wa.me/'+n+'" target="_blank" rel="noopener"><span>Whatsapp</span><small>'+esc(CONTACT.whatsapp)+"</small></a></li>")}
+  if(CONTACT.email){ul.insertAdjacentHTML("beforeend",'<li><div class="row"><span>Mail</span><small>'+esc(CONTACT.email)+' <button class="copy-btn" id="cpMail" type="button">Copiar</button></small></div></li>');
+    $("#cpMail").onclick=function(){const b=this,done=()=>{b.textContent="Copiado";setTimeout(()=>b.textContent="Copiar",1600)};try{navigator.clipboard.writeText(CONTACT.email).then(done,()=>{})}catch(e){}}}
+}
+
+/* menú y navegación */
+function navInit(){
+  const btn=$("#menuBtn"),nav=$("#nav");
+  const close=()=>{nav.classList.remove("open");btn.setAttribute("aria-expanded","false");btn.setAttribute("aria-label","Abrir menú");document.documentElement.style.overflow=""};
+  $("#navClose").onclick=()=>{close();btn.focus()};
+  btn.onclick=()=>{const o=nav.classList.toggle("open");btn.setAttribute("aria-expanded",o);btn.setAttribute("aria-label",o?"Cerrar menú":"Abrir menú");document.documentElement.style.overflow=o?"hidden":""};
+  $$("a",nav).forEach(a=>a.addEventListener("click",close));
+  addEventListener("keydown",e=>{if(e.key==="Escape"&&nav.classList.contains("open"))close()});
+  const links=$$("a[href^='#']",nav).filter(a=>a.getAttribute("href").length>1),map=new Map(links.map(a=>[a.getAttribute("href").slice(1),a]));
+  if("IntersectionObserver" in window){
+    const io=new IntersectionObserver(es=>es.forEach(e=>{const a=map.get(e.target.id);if(a&&e.isIntersecting){links.forEach(l=>l.removeAttribute("aria-current"));a.setAttribute("aria-current","true")}}),{rootMargin:"-45% 0px -50% 0px"});
+    map.forEach((_,id)=>{const s=document.getElementById(id);if(s)io.observe(s)});
+    const mo=new IntersectionObserver(es=>es.forEach(e=>{if(e.isIntersecting&&!$("#pan-me").hidden)metricsSeen()}),{threshold:.2});mo.observe($("#gMetrics"));
+  }
+}
+
+/* arranque */
+function cutEdges(){
+  const rgb=k=>"rgb("+COL[k].join(",")+")";
+  $$(".edge.cut").forEach((el,idx)=>{
+    const r=rng(41+idx*977),pts=[];let x=0,y=18+r()*60;pts.push([0,y]);
+    while(x<1000){
+      const dx=26+r()*96,ny=Math.max(10,Math.min(78,y+(r()-.5)*70));
+      x=Math.min(1000,x+dx);
+      if(r()<.4)pts.push([x,y]);      /* corte seco, vertical */
+      pts.push([x,ny]);y=ny;
+    }
+    const off=15,sh=pts.map((p,i)=>[i&&i<pts.length-1?p[0]-10:p[0],Math.min(97,p[1]+off)]);
+    const poly=(a,top)=>"M0,0 H1000 "+a.slice().reverse().map(p=>"L"+p[0].toFixed(1)+","+p[1].toFixed(1)).join(" ")+" Z";
+    el.innerHTML='<svg viewBox="0 0 1000 100" preserveAspectRatio="none" aria-hidden="true"><path d="'+poly(sh)+'" fill="'+rgb(el.dataset.strip)+'"/><path d="'+poly(pts)+'" fill="'+rgb(el.dataset.from)+'"/></svg>';
+  });
+}
+/* ---------- carruseles (celular): contador n / N ---------- */
+function carouselInit(){
+  const mq=matchMedia("(max-width:820px)");
+  $$(".masonry,.reels,.backstage,.metrics").forEach(el=>{
+    const c=document.createElement("p");c.className="carcnt";c.setAttribute("aria-hidden","true");el.after(c);
+    const upd=()=>{
+      const k=Array.from(el.children);if(!k.length||!mq.matches||!el.clientWidth){c.textContent="";return}
+      const end=el.scrollLeft+el.clientWidth>=el.scrollWidth-4;
+      let idx=0,best=1e9;k.forEach((n,i)=>{const d=Math.abs(n.offsetLeft-el.scrollLeft-parseFloat(getComputedStyle(el).paddingLeft));if(d<best){best=d;idx=i}});
+      if(end)idx=k.length-1;c.textContent=(idx+1)+" / "+k.length+"  ·  deslizá";
+    };
+    el.addEventListener("scroll",()=>requestAnimationFrame(upd),{passive:true});
+    addEventListener("resize",upd);document.addEventListener("tabshow",upd);upd();
+    new MutationObserver(upd).observe(el,{childList:true});
+  });
+}
+/* ---------- entrar siempre desde arriba ---------- */
+function startAtTop(){
+  try{if("scrollRestoration" in history)history.scrollRestoration="manual"}catch(e){}
+  if(location.hash&&location.hash.length>1)return;
+  let moved=false;const mark=()=>{moved=true};
+  ["wheel","touchstart","keydown","pointerdown"].forEach(ev=>addEventListener(ev,mark,{passive:true,once:true}));
+  const top=()=>{if(!moved)window.scrollTo({top:0,left:0,behavior:"instant"})};
+  top();addEventListener("load",top);addEventListener("pageshow",top);
+  if(document.fonts&&document.fonts.ready)document.fonts.ready.then(top);
+  [200,600,1400].forEach(ms=>setTimeout(top,ms));
+}
+/* ---------- títulos de sección: misma animación que CAOS ---------- */
+function titleChaos(){
+  const hs=$$("h2.h2");if(!hs.length)return;
+  hs.forEach((h,k)=>{
+    const txt=h.textContent.trim(),r=rng(77+k*19);let i=0,out="";
+    txt.split(/\s+/).forEach((w,wi)=>{
+      out+=(wi?" ":"")+'<span class="w">'+Array.from(w).map(ch=>{
+        const sx=r()<.5?-1:1,sy=r()<.5?-1:1,dx=sx*(.1+r()*.16),dy=sy*(.14+r()*.2),rot=(r()<.5?-1:1)*(10+r()*16);
+        return '<span class="l" style="--i:'+(i++)+';--dx:'+dx.toFixed(2)+'em;--dy:'+dy.toFixed(2)+'em;--r:'+rot.toFixed(0)+'deg">'+esc(ch)+"</span>";
+      }).join("")+"</span>";
+    });
+    h.setAttribute("aria-label",txt);h.innerHTML=out;h.classList.add("cz");
+    $$(".w,.l",h).forEach(n=>n.setAttribute("aria-hidden","true"));
+  });
+  if(RM||!("IntersectionObserver" in window)){hs.forEach(h=>h.classList.add("in","done"));return}
+  const io=new IntersectionObserver(es=>es.forEach(e=>{if(!e.isIntersecting)return;const h=e.target;io.unobserve(h);h.classList.add("in");
+    const n=h.querySelectorAll(".l").length;setTimeout(()=>h.classList.add("done"),1500+n*38+100)}),{threshold:.4});
+  hs.forEach(h=>io.observe(h));
+}
+function drawAll(){$$("canvas.edge").forEach((c,i)=>drawEdge(c,i));}
+buildFlyers();buildReels();buildFotos();buildBack();kitInit();buildMetrics();tabsInit();contactInit();navInit();
+startAtTop();filmGrain();dust();titleChaos();carouselInit();
+drawAll();heroThread();
+let rt;addEventListener("resize",()=>{clearTimeout(rt);rt=setTimeout(drawAll,200)});
+if(document.fonts&&document.fonts.ready)document.fonts.ready.then(()=>{});
+})();
+</script>
